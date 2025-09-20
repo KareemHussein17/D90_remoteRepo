@@ -5,7 +5,7 @@
 
 int main()
 {
-	/* first test */
+	/* seconed test */
    int arr[] = {-300, -4, 0, 5, 17, 19, 94, 103, 182, 241, 256};
    int value;
    int size = sizeof(arr)/sizeof(arr[0]);
